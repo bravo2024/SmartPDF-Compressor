@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+processed_files/
+*.pkl
+.streamlit/
